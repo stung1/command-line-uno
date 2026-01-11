@@ -24,13 +24,15 @@ MongoDB is required for this project. The server expects a `MONGO_URI` variable 
 ## Running the Project
 1. Install dependencies:
     ```bash
-    pip install -r requirements.txt
+        pip install -r requirements.txt
     ```
 2. Ensure MongoDB is running
 3. Start the server:
-    ```python server.py
+    ```bash
+        python server.py
     ```
 4. Run two clients on separate terminals
-    ```python client.py
+    ```bash
+        python client.py
     ```
 5. Follow on-screen instructions to play the game
